@@ -113,7 +113,7 @@
   --brass:#B8895A;
   --walnut:#6B4A33;
   --forest:#2F4F3A;
-  --orange:#E8822F;        /* fall CTA */
+  --orange:#E8822F;        /* seasonal CTA */
   --orange-hover:#F0913F;
   --ph-dark:#2B2A28;
   --ph-light:#D9D3CA;
@@ -209,7 +209,7 @@ div.ph::after{content:attr(data-label);position:absolute;left:16px;bottom:14px;r
 .beans svg{width:100%;height:100%;display:block}
 .beans use{fill:var(--bean)}
 
-/* ---------- Fall specials ---------- */
+/* ---------- Seasonal specials ---------- */
 .slider{position:relative}
 .slides{display:flex;gap:clamp(14px, 2vw, 24px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--edge);padding:0 var(--edge);scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .slides::-webkit-scrollbar{display:none}
@@ -873,7 +873,7 @@ dialog.contact::backdrop{background:rgba(10,10,10,.72);-webkit-backdrop-filter:b
       </button>
       <div class="menu-panel" id="menu-panel" hidden>
         <ul>
-          <li><a href="#fall">Fall specials</a></li>
+          <li><a href="#fall">Seasonal specials</a></li>
           <li><a href="#menu">Menu</a></li>
           <li><a href="#locations">Locations</a></li>
           <li><a href="#about">Our Story</a></li>
@@ -932,7 +932,7 @@ dialog.contact::backdrop{background:rgba(10,10,10,.72);-webkit-backdrop-filter:b
     <h1 id="hero-title">Belize's premier coffee shop</h1>
     <p class="h4-sub">with <a class="h4-sub-link" href="#locations">locations</a> in Belize City and Ladyville</p>
 
-    <a class="cta" href="#fall"><span>See fall drink specials</span><svg class="cta-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <a class="cta" href="#fall"><span>See festive drink specials</span><svg class="cta-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 
     <!-- Testimonial slider. Each slide: stars, quote, source. To add one, copy a <figure class="quote">. -->
     <div class="quotes" aria-roledescription="carousel" aria-label="Customer reviews">
@@ -972,23 +972,24 @@ dialog.contact::backdrop{background:rgba(10,10,10,.72);-webkit-backdrop-filter:b
 
 </section>
 
-<!-- ============ FALL SPECIALS ============
+<!-- ============ SEASONAL SPECIALS ============
      To add a drink, copy a <figure class="slide"> and point the <img> at a new cut-out
      (transparent PNG/WebP, about 720px wide) in /images. -->
 <section class="section light" id="fall" aria-labelledby="fall-title">
   <div class="wrap head">
-    <span class="label">Seasonal</span>
-    <h2 id="fall-title">Fall flavors are brewing</h2>
+    <span class="label">Festive menu</span>
+    <h2 id="fall-title">The most delicious time of the year</h2>
     <p>Limited-time drinks, available at both locations<br>while the season lasts.</p>
   </div>
-  <div class="slider" aria-roledescription="carousel" aria-label="Fall drinks">
+  <div class="slider" aria-roledescription="carousel" aria-label="Festive drinks">
     <div class="slides" tabindex="0">
-      <figure class="slide"><div class="frame"><img class="drink-img" src="images/fall-pumpkin-spice.webp" alt="Pumpkin Spice Latte" width="720" height="860" loading="lazy"></div><figcaption><h3>Pumpkin Spice Latte</h3></figcaption></figure>
-      <figure class="slide"><div class="frame"><img class="drink-img" src="images/fall-apple-chai.webp" alt="Apple of My Chai Latte" width="720" height="860" loading="lazy"></div><figcaption><h3>Apple of My Chai Latte</h3></figcaption></figure>
-      <figure class="slide"><div class="frame"><img class="drink-img" src="images/fall-toasted-marshmallow-matcha.webp" alt="Toasted Marshmallow Matcha Latte" width="720" height="860" loading="lazy"></div><figcaption><h3>Toasted Marshmallow Matcha Latte</h3></figcaption></figure>
-      <figure class="slide"><div class="frame"><img class="drink-img" src="images/fall-pumpchata.webp" alt="Pumpchata Latte" width="720" height="860" loading="lazy"></div><figcaption><h3>Pumpchata Latte</h3></figcaption></figure>
-      <figure class="slide"><div class="frame"><img class="drink-img" src="images/fall-sea-salt-maple.webp" alt="Sea Salt Maple Shaken Espresso" width="720" height="860" loading="lazy"></div><figcaption><h3>Sea Salt Maple Shaken Espresso</h3></figcaption></figure>
-      <figure class="slide"><div class="frame"><img class="drink-img" src="images/fall-banana-bread-matcha.webp" alt="Banana Bread Matcha Latte" width="720" height="860" loading="lazy"></div><figcaption><h3>Banana Bread Matcha Latte</h3></figcaption></figure>
+      <figure class="slide"><div class="frame"><img class="drink-img" src="images/festive-santas-cocoa.webp" alt="Santa’s Cocoa" width="720" height="860" loading="lazy"></div><figcaption><h3>Santa’s Cocoa</h3></figcaption></figure>
+      <figure class="slide"><div class="frame"><img class="drink-img" src="images/festive-tiramisu-macchiato.webp" alt="Tiramisu Macchiato" width="720" height="860" loading="lazy"></div><figcaption><h3>Tiramisu Macchiato</h3></figcaption></figure>
+      <figure class="slide"><div class="frame"><img class="drink-img" src="images/festive-grinch-frappe.webp" alt="The Grinch Frappe" width="720" height="860" loading="lazy"></div><figcaption><h3>The Grinch Frappe</h3></figcaption></figure>
+      <figure class="slide"><div class="frame"><img class="drink-img" src="images/festive-candy-cane-shaken-espresso.webp" alt="Candy Cane Shaken Espresso" width="720" height="860" loading="lazy"></div><figcaption><h3>Candy Cane Shaken Espresso</h3></figcaption></figure>
+      <figure class="slide"><div class="frame"><img class="drink-img" src="images/festive-cookie-butter-matcha.webp" alt="Cookie Butter Matcha Latte" width="720" height="860" loading="lazy"></div><figcaption><h3>Cookie Butter Matcha Latte</h3></figcaption></figure>
+      <figure class="slide"><div class="frame"><img class="drink-img" src="images/festive-rum-popo-frappuccino.webp" alt="Rum Popo Frappuccino" width="720" height="860" loading="lazy"></div><figcaption><h3>Rum Popo Frappuccino</h3></figcaption></figure>
+      <figure class="slide"><div class="frame"><img class="drink-img" src="images/festive-sorrel-ginger-refresher.webp" alt="Sorrel &amp; Ginger Refresher" width="720" height="860" loading="lazy"></div><figcaption><h3>Sorrel &amp; Ginger Refresher</h3></figcaption></figure>
     </div>
     <div class="slider-controls">
       <span class="arrows"><button type="button" data-dir="-1" aria-label="Previous drink"><svg style="transform:scaleX(-1)"><use href="#i-arrow"/></svg></button></span>
@@ -1087,8 +1088,8 @@ dialog.contact::backdrop{background:rgba(10,10,10,.72);-webkit-backdrop-filter:b
   </div>
   <div class="ticker" aria-label="Recent Instagram posts">
     <div class="ticker-track">
-      <div class="ticker-set"><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="tick-drink"><img src="images/fall-pumpkin-spice.webp" alt="" loading="lazy"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="ph" data-label="Instagram post"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="tick-drink"><img src="images/fall-apple-chai.webp" alt="" loading="lazy"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="ph" data-label="Instagram post"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="tick-drink"><img src="images/fall-toasted-marshmallow-matcha.webp" alt="" loading="lazy"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="ph" data-label="Instagram post"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="tick-drink"><img src="images/fall-pumpchata.webp" alt="" loading="lazy"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="ph" data-label="Instagram post"></div></a></div>
-      <div class="ticker-set" aria-hidden="true"><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="tick-drink"><img src="images/fall-pumpkin-spice.webp" alt="" loading="lazy"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="ph" data-label="Instagram post"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="tick-drink"><img src="images/fall-apple-chai.webp" alt="" loading="lazy"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="ph" data-label="Instagram post"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="tick-drink"><img src="images/fall-toasted-marshmallow-matcha.webp" alt="" loading="lazy"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="ph" data-label="Instagram post"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="tick-drink"><img src="images/fall-pumpchata.webp" alt="" loading="lazy"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="ph" data-label="Instagram post"></div></a></div>
+      <div class="ticker-set"><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="tick-drink"><img src="images/festive-santas-cocoa.webp" alt="" loading="lazy"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="ph" data-label="Instagram post"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="tick-drink"><img src="images/festive-tiramisu-macchiato.webp" alt="" loading="lazy"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="ph" data-label="Instagram post"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="tick-drink"><img src="images/festive-cookie-butter-matcha.webp" alt="" loading="lazy"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="ph" data-label="Instagram post"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="tick-drink"><img src="images/festive-grinch-frappe.webp" alt="" loading="lazy"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="ph" data-label="Instagram post"></div></a></div>
+      <div class="ticker-set" aria-hidden="true"><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="tick-drink"><img src="images/festive-santas-cocoa.webp" alt="" loading="lazy"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="ph" data-label="Instagram post"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="tick-drink"><img src="images/festive-tiramisu-macchiato.webp" alt="" loading="lazy"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="ph" data-label="Instagram post"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="tick-drink"><img src="images/festive-cookie-butter-matcha.webp" alt="" loading="lazy"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="ph" data-label="Instagram post"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="tick-drink"><img src="images/festive-grinch-frappe.webp" alt="" loading="lazy"></div></a><a class="tick-item" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener" tabindex="-1"><div class="ph" data-label="Instagram post"></div></a></div>
     </div>
   </div>
 </section>
@@ -1114,16 +1115,13 @@ dialog.contact::backdrop{background:rgba(10,10,10,.72);-webkit-backdrop-filter:b
   <div class="wrap events-grid">
     <div class="events-text">
       <span class="label">Events</span>
-      <h2 id="events-title">What's happening?</h2>
-      <p>We often host pop-up markets and other community events. Follow our Instagram page to stay in the loop.</p>
+      <h2 id="events-title">What’s coming up?</h2>
+      <p>Join us at Paradise Point, Belize City, on Saturday, December 19, for our Christmas Pop Up Market, Part 2. Festive finds, delicious bites, cozy sips.</p>
       <a class="cta cta--dark" href="https://www.instagram.com/brew.bz/" target="_blank" rel="noopener"><span>Follow on Instagram</span><svg class="cta-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
     <div class="ev-slider" aria-roledescription="carousel" aria-label="Upcoming events">
       <ul class="ev-track">
-        <!-- Christmas holiday pop-up markets teaser (dates to be announced). Replace with dated flyers when announced. -->
-        <li class="ev-slide"><div class="ev-frame"><img src="images/event-christmas-coming.webp" alt="Christmas is coming: follow Brew on Instagram @brew.bz and keep your eyes out for holiday pop-up markets, with dates to be announced soon. Stay tuned. #BrewBelize" width="880" height="1100" loading="lazy"></div></li>
-        <!-- Fall menu promo -->
-        <li class="ev-slide"><div class="ev-frame"><img src="images/event-fall-menu.webp" alt="Now pouring: Brew's fall menu, featuring Seasonal Chai Shake, Pumpkin Spice Latte and Toasted Marshmallow Matcha Latte." width="880" height="1100" loading="lazy"></div></li>
+        <li class="ev-slide"><div class="ev-frame"><img src="images/event-christmas-market-dec19.webp" alt="Brew Coffee House Christmas Pop Up Market, Part 2. Saturday, December 19, 2026, at Paradise Point, Belize City. Fifteen local vendors. Festive finds, delicious bites, cozy sips." width="880" height="1100" loading="lazy"></div></li>
       </ul>
       <div class="ev-controls" hidden>
         <button class="ev-btn" type="button" data-ev="-1" aria-label="Previous event"><svg viewBox="0 0 24 24" aria-hidden="true" style="transform:scaleX(-1)"><use href="#i-arrow"/></svg></button>
@@ -1307,11 +1305,11 @@ dialog.contact::backdrop{background:rgba(10,10,10,.72);-webkit-backdrop-filter:b
   var contact=$('#contact');
   $$('[data-open-contact]').forEach(function(b){b.addEventListener('click',function(){setNav(false);contact.showModal()})});
 
-  /* Fall slider */
+  /* Seasonal slider */
   var track=$('.slides'), slides=$$('.slide',track), bar=$('.progress i');
   function current(){var x=track.scrollLeft,best=0,dist=1e9;slides.forEach(function(s,i){var d=Math.abs(s.offsetLeft-slides[0].offsetLeft-x);if(d<dist){dist=d;best=i}});return best}
   function go(i){i=Math.max(0,Math.min(slides.length-1,i));track.scrollTo({left:slides[i].offsetLeft-slides[0].offsetLeft,behavior:'smooth'})}
-  function sync(){var max=track.scrollWidth-track.clientWidth,f=max>0?track.scrollLeft/max:0,w=Math.max(18,100/slides.length);bar.style.width=w+'%';bar.style.left=(f*(100-w))+'%'}
+  function sync(){var max=track.scrollWidth-track.clientWidth,f=max>0?track.scrollLeft/max:0,w=Math.max(12,100/slides.length);bar.style.width=w+'%';bar.style.left=(f*(100-w))+'%'}
   slides.forEach(function(s,i){s.setAttribute('aria-roledescription','slide');s.setAttribute('aria-label',(i+1)+' of '+slides.length)});
   track.addEventListener('scroll',function(){requestAnimationFrame(sync)},{passive:true});
   $$('.slider-controls [data-dir]').forEach(function(b){b.addEventListener('click',function(){go(current()+Number(b.dataset.dir))})});
